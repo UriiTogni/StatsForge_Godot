@@ -1,0 +1,118 @@
+{
+  "entity": {
+	"id": "knight",
+	"name": "Knight",
+	"stats": [
+	  {
+		"id": "health",
+		"baseValue": 180,
+		"min": 50,
+		"max": 300
+	  },
+	  {
+		"id": "damage",
+		"baseValue": 35,
+		"min": 5,
+		"max": 120
+	  },
+	  {
+		"id": "stamina",
+		"baseValue": 100,
+		"min": 0,
+		"max": 150
+	  },
+	  {
+		"id": "mana",
+		"baseValue": 30,
+		"min": 0,
+		"max": 80
+	  },
+	  {
+		"id": "defense",
+		"baseValue": 40,
+		"min": 0,
+		"max": 120
+	  },
+	  {
+		"id": "crit",
+		"baseValue": 8,
+		"min": 0,
+		"max": 100
+	  },
+	  {
+		"id": "speed",
+		"baseValue": 4,
+		"min": 0,
+		"max": 12
+	  }
+	],
+	"modifiers": [
+	  {
+		"id": "knight_iron_will",
+		"name": "Iron Will",
+		"target": "health",
+		"operation": "percent",
+		"value": 10,
+		"active": true
+	  },
+	  {
+		"id": "knight_rage_mode",
+		"name": "Rage Mode",
+		"target": "damage",
+		"operation": "multiply",
+		"value": 1.5,
+		"active": true,
+		"duration": 10,
+		"condition": {
+		  "type": "hp_below",
+		  "threshold": 30
+		}
+	  }
+	],
+	"items": [
+	  "anillo",
+      "espada_del_rey"
+	]
+  },
+  "items": [
+	{
+	  "id": "anillo",
+	  "name": "Anillo",
+	  "description": "Un anillo para dominarlos a todos",
+	  "category": "Accessory",
+	  "modifiers": [
+		{
+		  "id": "anillo_observado",
+		  "name": "Observado",
+		  "target": "health",
+		  "operation": "percent",
+		  "value": -10,
+		  "active": true
+		},
+		{
+		  "id": "anillo_furia_oscura",
+		  "name": "Furia oscura",
+		  "target": "damage",
+		  "operation": "percent",
+		  "value": 15,
+		  "active": true
+		}
+	  ]
+	},
+	{
+	  "id": "espada_del_rey",
+	  "name": "Espada del Rey",
+	  "category": "Weapon",
+	  "modifiers": [
+		{
+		  "id": "espada_del_rey_profecia_sagrada",
+		  "name": "Profecia sagrada",
+		  "target": "damage",
+		  "operation": "add",
+		  "value": 10,
+		  "active": true
+		}
+	  ]
+	}
+  ]
+}

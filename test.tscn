@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dsphhg7ytvnsy"]
+
+[ext_resource type="Script" uid="uid://dbf4vdfmxuhs5" path="res://test.gd" id="1_8uh7m"]
+[ext_resource type="Script" uid="uid://dxcby2wendh72" path="res://addons/statsforge_engine/core/api.gd" id="2_8uh7m"]
+
+[node name="Node" type="Node" unique_id=117747159]
+script = ExtResource("1_8uh7m")
+
+[node name="StatsForgeEngine" type="Node" parent="." unique_id=452345704]
+script = ExtResource("2_8uh7m")
+json_config_path = "res://Class & Items.json"
+Health = 180.0
+Damage = 77.62499999999999
+Stamina = 100.0
+Mana = 30.0
+Defense = 40.0
+Crit = 8.0
+Speed = 4.0
+Clase_Detectada = "Knight"
+metadata/_custom_type_script = "uid://dxcby2wendh72"
